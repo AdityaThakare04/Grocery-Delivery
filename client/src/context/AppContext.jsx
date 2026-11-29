@@ -8,8 +8,12 @@ export const AppContext = createContext();
     const Navigate = useNavigate();
     const [user, setUser] = useState(null);
     const [isSeller,setIsSeller] = useState(false);
+    const [showUserLogin,setShowUserLogin] = useState(false);
+    
 
-    const value = {Navigate,user,setUser,isSeller,setIsSeller};
+
+    const value = {Navigate, user, setUser,isSeller, setIsSeller, showUserLogin,setShowUserLogin}
+
         return <AppContext.Provider value={value}>
         {children}
         </AppContext.Provider>
